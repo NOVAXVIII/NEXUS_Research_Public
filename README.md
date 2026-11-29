@@ -7,6 +7,7 @@ NEXUS is a research method—not a separate proven AI system, an autonomous agen
 ## Start here
 
 - [The NEXUS method](NEXUS-METHOD.md)
+- [NEXUS Philosophy 001 — A Philosophy of Shared Intelligence](NEXUS-PHILOSOPHY-001.md)
 - [Robustness, verification, and transfer protocol](ROBUSTNESS-AND-TRANSFER-PROTOCOL.md)
 - [Evidence and uncertainty standards](EVIDENCE-STANDARDS.md)
 - [Cross-scale cognition framework](CROSS-SCALE-COGNITION.md)
@@ -34,6 +35,10 @@ NEXUS is a research method—not a separate proven AI system, an autonomous agen
 - Negative, mixed, and inconclusive results are retained.
 - New experiments must justify their cost and answer a decision-relevant unresolved question.
 - Respect participant consent, privacy, platform rules, and data minimization.
+
+## Philosophical foundation
+
+NEXUS Philosophy 001 proposes seven commitments: reality independent of belief; revision as part of understanding; difference as a resource for discovery; demonstrated independence; uncertainty as information; memory that preserves learning; and intelligence that expands others' capabilities. It distinguishes empirical, theoretical, and philosophical inquiry, and treats its scientific references as foundations for parts of the philosophy—not proof of NEXUS as a whole. The document is a living framework, not a validated scientific theory.
 
 ## Current scope
 
