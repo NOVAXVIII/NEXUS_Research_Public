@@ -92,3 +92,7 @@ A structured checklist can improve transparency without guaranteeing correctness
 ## Robustness, verification, and transfer
 
 For material claims or capability evaluations, apply the [NEXUS Robustness, Verification, and Transfer Protocol](ROBUSTNESS-AND-TRANSFER-PROTOCOL.md) proportionately. It distinguishes assertion, internal record, external read-back, and independently controlled reproduction; separates evidence support from accessibility; tests correction transfer and safeguard enforcement; distinguishes group performance from post-collaboration capability; and separates added information from altered retrieval. These are proposed design standards, not empirical evidence that NEXUS improves performance.
+
+## Philosophical context
+
+The [NEXUS Philosophy 001](NEXUS-PHILOSOPHY-001.md) sets out the project's proposed philosophical commitments and the relationship between empirical, theoretical, and philosophical inquiry. It informs how this method frames questions and interprets collaboration, uncertainty, independence, and learning. It does not replace the evidence rules or experiment gate above, and it is not a validated scientific theory.
